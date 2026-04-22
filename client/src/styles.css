@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { color: white; }
+
+.glow-card {
+  @apply border border-cyan-400/40 bg-slate-900/70 shadow-[0_0_25px_rgba(0,229,255,0.15)] rounded-xl;
+}
+
+.micdrop {
+  animation: micdrop 1s ease-in forwards;
+}
+
+@keyframes micdrop {
+  0% { transform: translateY(0) rotate(0); opacity: 1; }
+  100% { transform: translateY(60px) rotate(20deg); opacity: 0.2; }
+}
